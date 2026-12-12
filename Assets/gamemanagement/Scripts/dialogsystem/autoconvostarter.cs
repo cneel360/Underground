@@ -3,10 +3,13 @@ using DialogueEditor;
 using StarterAssets;
 using Unity.VisualScripting;
 using UnityEngine.InputSystem;
+using System.IO.Pipes;
 public class autoconvostarter : MonoBehaviour
 {
    // public UpdateQuest target0;
-        public NPCConversation myconvo;
+        public NPCConversation myconvo1;
+        public NPCConversation myconvo2;
+         public NPCConversation myconvo;
   //  public StarterAssetsInputs inputs;
     public mousemanager mousemanager;
     public bool dialogeactive;

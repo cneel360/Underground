@@ -1,3 +1,4 @@
+
 using UnityEngine;
 
 public class introquestmanager : MonoBehaviour
@@ -5,6 +6,7 @@ public class introquestmanager : MonoBehaviour
     public QuestManager qm;
     public QuestObject qo;
     public int qid;
+    public bool hasfinishedativation;
     public bool  hasbeenactivated;    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -19,6 +21,7 @@ public class introquestmanager : MonoBehaviour
             qm.flashupdatequest("Finished Activating AA positions");
             qo.description = "all of the AA have been activated";
             hasbeenactivated = true;
+             hasfinishedativation = true;
         }
     }
 }
