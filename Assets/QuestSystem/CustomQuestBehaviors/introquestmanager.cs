@@ -7,7 +7,8 @@ public class introquestmanager : MonoBehaviour
     public QuestObject qo;
     public int qid;
     public bool hasfinishedativation;
-    public bool  hasbeenactivated;    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    public bool  hasbeenactivated;
+    public GameObject tunnelplugs;    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
      qo = qm.GetQuest(qid);   
@@ -23,5 +24,9 @@ public class introquestmanager : MonoBehaviour
             hasbeenactivated = true;
              hasfinishedativation = true;
         }
+    }
+    public void UnplugTunnel()
+    {
+        tunnelplugs.SetActive(false);
     }
 }
