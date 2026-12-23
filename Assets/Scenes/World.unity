@@ -7102,7 +7102,7 @@ PrefabInstance:
       objectReference: {fileID: 364040821}
     - target: {fileID: 871733291190398740, guid: 951719351a1d0194c95341d5b41b0187, type: 3}
       propertyPath: m_VersionIndex
-      value: 3964
+      value: 3994
       objectReference: {fileID: 0}
     - target: {fileID: 1358466720476137037, guid: 951719351a1d0194c95341d5b41b0187, type: 3}
       propertyPath: m_Name
@@ -7116,13 +7116,21 @@ PrefabInstance:
       propertyPath: m_Mesh
       value: 
       objectReference: {fileID: 1467012951}
+    - target: {fileID: 4051841849150111858, guid: 951719351a1d0194c95341d5b41b0187, type: 3}
+      propertyPath: manager
+      value: 
+      objectReference: {fileID: 7678738742518443631}
+    - target: {fileID: 4051841849150111858, guid: 951719351a1d0194c95341d5b41b0187, type: 3}
+      propertyPath: questid
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 4500572817333150811, guid: 951719351a1d0194c95341d5b41b0187, type: 3}
       propertyPath: m_Mesh
       value: 
       objectReference: {fileID: 1515236426}
     - target: {fileID: 4500572817333150811, guid: 951719351a1d0194c95341d5b41b0187, type: 3}
       propertyPath: m_VersionIndex
-      value: 113
+      value: 143
       objectReference: {fileID: 0}
     - target: {fileID: 4824674887277571871, guid: 951719351a1d0194c95341d5b41b0187, type: 3}
       propertyPath: m_Mesh
@@ -7176,13 +7184,33 @@ PrefabInstance:
       propertyPath: m_Mesh
       value: 
       objectReference: {fileID: 364040821}
+    - target: {fileID: 8625123265640273641, guid: 951719351a1d0194c95341d5b41b0187, type: 3}
+      propertyPath: m
+      value: 
+      objectReference: {fileID: 7678738742518443631}
+    - target: {fileID: 8625123265640273641, guid: 951719351a1d0194c95341d5b41b0187, type: 3}
+      propertyPath: qid
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8625123265640273641, guid: 951719351a1d0194c95341d5b41b0187, type: 3}
+      propertyPath: uqs
+      value: 
+      objectReference: {fileID: 404199996}
+    - target: {fileID: 8625123265640273641, guid: 951719351a1d0194c95341d5b41b0187, type: 3}
+      propertyPath: message
+      value: You Escaped
+      objectReference: {fileID: 0}
+    - target: {fileID: 8625123265640273641, guid: 951719351a1d0194c95341d5b41b0187, type: 3}
+      propertyPath: usetrigger
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 9028866247092367201, guid: 951719351a1d0194c95341d5b41b0187, type: 3}
       propertyPath: m_Mesh
       value: 
       objectReference: {fileID: 1467012951}
     - target: {fileID: 9028866247092367201, guid: 951719351a1d0194c95341d5b41b0187, type: 3}
       propertyPath: m_VersionIndex
-      value: 113
+      value: 143
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
